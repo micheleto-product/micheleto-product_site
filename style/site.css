@@ -283,3 +283,14 @@ input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:3px sol
   .header-in{gap:.4rem}
   .app-bar .app-bar__item{font-size:.72rem}
 }
+/* v5.1: Baixar aplicativo bem visível */
+.btn--download{background:linear-gradient(135deg,#0369A1,#0284C7);color:#fff;border-color:rgba(52,224,161,.7)}
+.btn--download:hover{background:linear-gradient(135deg,#0D2EA0,#0369A1);color:#fff}
+.btn--download .icon-inline{color:var(--signal)}
+.install-chip .chip-short{display:none}
+@media (max-width:760px){
+  .install-chip{flex-direction:column;gap:0}
+  .install-chip .icon-inline{width:20px;height:20px}
+  .install-chip .chip-full{display:none}
+  .install-chip .chip-short{display:block;font-size:.58rem;font-weight:800;line-height:1.1}
+}
