@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://micheleto-product.github.io/micheleto-product_site/</loc></url>
-  <url><loc>https://micheleto-product.github.io/micheleto-product_site/roots/servicos/</loc></url>
-  <url><loc>https://micheleto-product.github.io/micheleto-product_site/roots/academy/</loc></url>
-  <url><loc>https://micheleto-product.github.io/micheleto-product_site/roots/micheleto/</loc></url>
-  <url><loc>https://micheleto-product.github.io/micheleto-product_site/roots/contato/</loc></url>
-  <url><loc>https://micheleto-product.github.io/micheleto-product_site/roots/noticias/</loc></url>
+  <url><loc>https://micheleto-product.github.io/micheleto-product_site/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://micheleto-product.github.io/micheleto-product_site/roots/servicos/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://micheleto-product.github.io/micheleto-product_site/roots/academy/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://micheleto-product.github.io/micheleto-product_site/roots/micheleto/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://micheleto-product.github.io/micheleto-product_site/roots/contato/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://micheleto-product.github.io/micheleto-product_site/roots/noticias/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://micheleto-product.github.io/micheleto-product_site/roots/noticias/pilares-de-growth-marketing.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://micheleto-product.github.io/micheleto-product_site/roots/palestras/</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>
