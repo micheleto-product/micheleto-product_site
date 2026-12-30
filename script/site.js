@@ -14,20 +14,20 @@
     menuButton.addEventListener("click", function () {
       var open = nav.classList.toggle("open");
       menuButton.setAttribute("aria-expanded", String(open));
-      menuButton.textContent = open ? "Fechar menu" : "Menu";
+      menuButton.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
     });
     nav.addEventListener("click", function (event) {
       if (event.target.closest("a")) {
         nav.classList.remove("open");
         menuButton.setAttribute("aria-expanded", "false");
-        menuButton.textContent = "Menu";
+        menuButton.setAttribute("aria-label", "Abrir menu");
       }
     });
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape" && nav.classList.contains("open")) {
         nav.classList.remove("open");
         menuButton.setAttribute("aria-expanded", "false");
-        menuButton.textContent = "Menu";
+        menuButton.setAttribute("aria-label", "Abrir menu");
         menuButton.focus();
       }
     });
@@ -84,33 +84,63 @@
     });
   }
 
-  // PWA: service worker + botão de instalação quando o navegador oferecer
+  // Barra inferior: marca a página atual mesmo em rotas equivalentes
+  var here = location.pathname.replace(/index\.html$/, "");
+  document.querySelectorAll(".app-bar__item").forEach(function (item) {
+    var target = new URL(item.getAttribute("href"), location.href).pathname.replace(/index\.html$/, "");
+    if (target === here) item.setAttribute("aria-current", "page");
+    else if (item.getAttribute("aria-current") === "page" && here !== target) item.removeAttribute("aria-current");
+  });
+
+  // PWA: service worker + instalação com botão visível e instrução clara
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () {
       navigator.serviceWorker.register(root + "sw.js", { scope: root }).catch(function () {});
     });
   }
   var deferredInstall = null;
-  var installButtons = document.querySelectorAll(".install-button");
+  var installButtons = document.querySelectorAll("[data-install]");
+  var installNotes = document.querySelectorAll("[data-install-note]");
+  var installHelps = document.querySelectorAll("[data-install-help]");
+  var isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  function markInstalled() {
+    installButtons.forEach(function (b) { b.hidden = true; });
+    installNotes.forEach(function (n) { n.textContent = "Você já está usando o aplicativo instalado do Micheleto Growth."; });
+    installHelps.forEach(function (h) { h.hidden = true; });
+  }
+  if (isStandalone) markInstalled();
   window.addEventListener("beforeinstallprompt", function (event) {
     event.preventDefault();
     deferredInstall = event;
-    installButtons.forEach(function (b) { b.hidden = false; });
+    track("pwa_install_available", { page_path: location.pathname });
   });
   installButtons.forEach(function (button) {
     button.addEventListener("click", function () {
-      if (!deferredInstall) return;
-      deferredInstall.prompt();
-      deferredInstall.userChoice.then(function (choice) {
-        track("pwa_install_prompt", { outcome: choice.outcome });
-        deferredInstall = null;
-        installButtons.forEach(function (b) { b.hidden = true; });
-      });
+      if (deferredInstall) {
+        deferredInstall.prompt();
+        deferredInstall.userChoice.then(function (choice) {
+          track("pwa_install_prompt", { outcome: choice.outcome });
+          deferredInstall = null;
+          if (choice.outcome === "accepted") markInstalled();
+        });
+        return;
+      }
+      // Sem prompt do navegador (iPhone ou já oferecido): mostra o passo a passo.
+      track("pwa_install_help", { platform: isIOS ? "ios" : "other", page_path: location.pathname });
+      var help = document.querySelector("[data-install-help]");
+      if (help) {
+        help.open = true;
+        help.scrollIntoView({ behavior: "smooth", block: "center" });
+        var summary = help.querySelector("summary");
+        if (summary) summary.focus({ preventScroll: true });
+      }
     });
   });
   window.addEventListener("appinstalled", function () {
     track("pwa_installed", {});
-    installButtons.forEach(function (b) { b.hidden = true; });
+    markInstalled();
   });
 
   var year = document.querySelector("[data-year]");
