@@ -1,9 +1,9 @@
-// Micheleto Growth PWA v6: páginas rede-primeiro, ativos cache-primeiro com atualização.
-const CACHE = "micheleto-growth-v6";
+// Micheleto Growth PWA v7: páginas rede-primeiro, ativos cache-primeiro com atualização.
+const CACHE = "micheleto-growth-v7";
 const CORE = [
   "./", "index.html", "offline.html",
-  "style/site.css?v=6", "script/site.js?v=6", "manifest.webmanifest",
-  "assets/logo-mark.svg", "assets/logo-maskable.svg", "assets/logo-horizontal.svg", "assets/icon.svg", "assets/hero-growth.svg", "assets/app-growth.svg",
+  "style/site.css?v=7", "script/site.js?v=7", "manifest.webmanifest",
+  "assets/logo-m.svg", "assets/logo-m-light.svg", "assets/logo-m-pwa.svg", "assets/logo-mark.svg", "assets/logo-maskable.svg", "assets/logo-horizontal.svg", "assets/icon.svg", "assets/hero-growth.svg", "assets/app-growth.svg",
   "assets/experiments.svg", "assets/data-dashboard.svg", "assets/retention.svg", "assets/academy.svg",
   "roots/servicos/index.html", "roots/academy/index.html", "roots/micheleto/index.html",
   "roots/contato/index.html", "roots/noticias/index.html",
