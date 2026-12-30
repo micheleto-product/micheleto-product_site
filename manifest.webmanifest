@@ -1,0 +1,24 @@
+{
+  "name": "Micheleto Growth",
+  "short_name": "Micheleto Growth",
+  "description": "Growth para aplicativos, produtos digitais e empresas, com Guilherme Micheleto.",
+  "lang": "pt-BR",
+  "id": ".",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#041553",
+  "theme_color": "#0D2EA0",
+  "categories": ["business", "education", "productivity"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "img/section-hero/capa.png", "sizes": "545x494", "type": "image/png", "purpose": "any" },
+    { "src": "img/section-logos/logo-micheleto.png", "sizes": "298x84", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Serviços de Growth", "url": "roots/servicos/index.html" },
+    { "name": "Micheleto Academy", "url": "roots/academy/index.html" },
+    { "name": "Contato", "url": "roots/contato/index.html" }
+  ]
+}

@@ -327,7 +327,7 @@ header {
 
 .servicos-item {
     position: relative;
-    background-image: url('/img/section-services/background-servicos.png');
+    background-image: url('../img/section-services/background-servicos.png');
     background-size: cover;
     background-position: center;
     padding: 0rem 0rem; /* Remove padding do contêiner geral */

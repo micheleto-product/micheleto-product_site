@@ -49,26 +49,10 @@ function toggleSubMenu(className) {
 document.addEventListener('DOMContentLoaded', function() {
     // Conteúdo dinâmico dos serviços
     const arquiteturaHome = [
-        {
-            title: 'Notícias',
-            image: 'img/section-arquiteture/logo-ux-ser-arquiteture.png',
-            description: 'Últimas notícias e tendências em UX para você.'
-        },
-        {
-            title: 'Micheleto',
-            image: 'img/section-arquiteture/logo-ux-ser-arquiteture.png',
-            description: 'De especialista a consultor na área de UX'
-        },
-        {
-            title: 'Serviços',
-            image: 'img/section-arquiteture/logo-ux-ser-arquiteture.png',
-            description: 'Soluções UX inovadoras para seu projeto'
-        },
-        {
-            title: 'Academy',
-            image: 'img/section-arquiteture/logo-ux-ser-arquiteture.png',
-            description: 'Cursos de UX para impulsionar sua carreira'
-        },
+        { title: 'Serviços de Growth', image: 'img/section-logos/logo-micheleto.png', description: 'Aquisição, ativação, conversão e retenção para aplicativos, produtos digitais e empresas.', link: 'roots/servicos/index.html' },
+        { title: 'Micheleto Academy', image: 'img/section-logos/logo-micheleto.png', description: 'Aprenda Growth na prática, do fundamento ao experimento.', link: 'roots/academy/index.html' },
+        { title: 'Minha história', image: 'img/section-logos/logo-micheleto.png', description: 'Da publicidade e do UX ao Growth e à Micheleto Company.', link: 'roots/micheleto/index.html' },
+        { title: 'Sinal', image: 'img/section-logos/logo-micheleto.png', description: 'Meu produto de leitura de Growth, em produção aberta.', link: 'https://sinal-tawny.vercel.app' },
     ];
 
     const arquiteturaHomeContainer = document.getElementById('arquitetureHomeContainer');
@@ -77,14 +61,10 @@ document.addEventListener('DOMContentLoaded', function() {
         const serviceCard = document.createElement('div');
         serviceCard.classList.add('arquiteture-home-card');
         serviceCard.innerHTML = `
-            <div class="card-image">
-                <img src="${service.image}" alt="${service.title}">
-            </div>
-            <div class="card-content">
-                <h3>${service.title}</h3>
-                <p>${service.description}</p>
-            </div>
-        `;
+            <a href="${service.link}" style="color:#fff;text-decoration:none">
+            <div class="card-image"><img src="${service.image}" alt="" loading="lazy"></div>
+            <div class="card-content"><h3>${service.title}</h3><p>${service.description}</p></div>
+            </a>`;
         arquiteturaHomeContainer.appendChild(serviceCard);
     });
     // ---------------------- Section Arquiteture ------------------------
@@ -174,7 +154,7 @@ document.addEventListener('DOMContentLoaded', function() {
         requestAnimationFrame(animate);
     }
 
-    startParticles();
+    if (window.matchMedia('(pointer:fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) startParticles();
     // ---------------------- Cursor ------------------------
     // ------------------- Section Serviços -----------------
     const carouselWrapper = document.querySelector('.carousel-wrapper');
@@ -203,14 +183,14 @@ document.addEventListener('DOMContentLoaded', function() {
         goToSlide(prevSlideIndex);
     }
 
-    nextButton.addEventListener('click', nextSlide);
-    prevButton.addEventListener('click', prevSlide);
+    if (nextButton) nextButton.addEventListener('click', nextSlide);
+    if (prevButton) prevButton.addEventListener('click', prevSlide);
 
     indicators.forEach((indicator, index) => {
         indicator.addEventListener('click', () => goToSlide(index));
     });
 
-    setInterval(nextSlide, 5000); // Auto-slide every 5 segundos
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(nextSlide, 6000);
 });
     // ------------------- Section Serviços -----------------
     // ------------------- Section Portifólio -----------------
@@ -218,46 +198,12 @@ document.addEventListener('DOMContentLoaded', function() {
     document.addEventListener('DOMContentLoaded', function () {
         // Conteúdo dinâmico do portfólio
         const portfolioItems = [
-            {
-                title: 'Superhuman',
-                image: 'img/section-portifolio/superhuman.png',
-                description: 'Information Architect'
-            },
-            {
-                title: 'Loggi',
-                image: 'img/section-portifolio/superhuman.png',
-                description: 'UX Strategy'
-            },
-            {
-                title: 'Ebanx',
-                image: 'img/section-portifolio/superhuman.png',
-                description: 'UX Research'
-            },
-            {
-                title: 'Petlove',
-                image: 'img/section-portifolio/superhuman.png',
-                description: 'Visual Design'
-            },
-            {
-                title: 'FlowMapp',
-                image: 'img/section-portifolio/superhuman.png',
-                description: 'Growth Design'
-            },
-            {
-                title: 'Maze',
-                image: 'img/section-portifolio/superhuman.png',
-                description: 'Full Stack'
-            },
-            {
-                title: 'Tilda',
-                image: 'img/section-portifolio/superhuman.png',
-                description: 'Business Analysis'
-            },
-            {
-                title: 'Framer',
-                image: 'img/section-portifolio/superhuman.png',
-                description: 'Interaction Design'
-            },
+            { title: 'Sinal', image: 'img/section-logos/logo-micheleto.png', description: 'Produto de leitura de Growth em produção aberta', link: 'https://sinal-tawny.vercel.app' },
+            { title: 'Micheleto Growth', image: 'img/section-logos/logo-micheleto.png', description: 'Este site e aplicativo, feito para vender Growth', link: 'roots/servicos/index.html' },
+            { title: 'Micheleto Academy', image: 'img/section-logos/logo-micheleto.png', description: 'Trilhas para aprender Growth na prática', link: 'roots/academy/index.html' },
+            { title: 'Micheleto Company', image: 'img/section-logos/logo-micheleto.png', description: 'Minha empresa de produtos digitais', link: 'roots/micheleto/index.html' },
+            { title: 'Binah', image: 'img/section-logos/logo-micheleto.png', description: 'Aplicativo gamificado de aprendizado que estou finalizando', link: 'https://micheleto-product.github.io/binah-site/' },
+            { title: 'Notícias de Growth', image: 'img/section-logos/logo-micheleto.png', description: 'Notas e leituras sobre crescimento e produto', link: 'roots/noticias/index.html' },
         ];
     
         const portfolioItemsContainer = document.getElementById('portfolioItemsContainer');
@@ -267,52 +213,13 @@ document.addEventListener('DOMContentLoaded', function() {
             const portfolioItem = document.createElement('div');
             portfolioItem.classList.add('portfolio-item');
             portfolioItem.innerHTML = `
-                <div class="item-image">
-                    <img src="${item.image}" alt="${item.title}">
-                </div>
-                <div class="item-content">
-                    <h3>${item.title}</h3>
-                    <p>${item.description}</p>
-                </div>
-            `;
+                <a href="${item.link}">
+                <div class="item-image"><img src="${item.image}" alt="" loading="lazy"></div>
+                <div class="item-content"><h3>${item.title}</h3><p>${item.description}</p></div>
+                </a>`;
             portfolioItemsContainer.appendChild(portfolioItem);
         });
     
-        // Carrossel de Portfólio
-        let currentPortfolioIndex = 0;
-    
-        function updatePortfolioDisplay() {
-            const itemsPerPage = 8; // Exibir 8 itens de cada vez
-            const totalItems = portfolioItems.length;
-            const totalPages = Math.ceil(totalItems / itemsPerPage);
-    
-            // Calcular a posição da transformação
-            portfolioItemsContainer.style.transform = `translateX(-${(currentPortfolioIndex * itemsPerPage) * 100 / 8}%)`;
-            
-            // Ocultar/mostrar botões
-            document.querySelector('.carousel-prev').style.display = currentPortfolioIndex === 0 ? 'none' : 'block';
-            document.querySelector('.carousel-next').style.display = currentPortfolioIndex === totalPages - 1 ? 'none' : 'block';
-        }
-    
-        // Evento de clique para a seta esquerda
-        document.querySelector('.carousel-prev').addEventListener('click', () => {
-            if (currentPortfolioIndex > 0) {
-                currentPortfolioIndex--;
-                updatePortfolioDisplay();
-            }
-        });
-    
-        // Evento de clique para a seta direita
-        document.querySelector('.carousel-next').addEventListener('click', () => {
-            const totalItems = portfolioItems.length;
-            const totalPages = Math.ceil(totalItems / 8);
-            if (currentPortfolioIndex < totalPages - 1) {
-                currentPortfolioIndex++;
-                updatePortfolioDisplay();
-            }
-        });
-    
-        updatePortfolioDisplay(); // Atualizar a exibição inicial
     });
     
 
@@ -365,7 +272,7 @@ function initBiografiaDots() {
     showBiografiaSlide(biografiaIndex); // Mostra o primeiro slide
 }
 
-initBiografiaDots(); // Inicializa as bolinhas
+if (biografiaDotsContainer && biografiaSlides.length) initBiografiaDots();
 
 // ------------------- Section Biográfia -----------------
 
@@ -387,7 +294,7 @@ const observer = new IntersectionObserver((entries) => {
 });
 
 // Inicia a observação
-observer.observe(marcasSection);
+if (marcasSection) observer.observe(marcasSection);
 
 // -------------------- Section Marcas ----------------
 

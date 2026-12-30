@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://micheleto-product.github.io/micheleto-product_site/sitemap.xml
