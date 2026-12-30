@@ -30,3 +30,6 @@
 - [E-mail marketing que vende: lista própria, segmentação e automação com consentimento](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/email-marketing-que-vende.html)
 - [Community-Led Growth: crescer com a comunidade, não só para ela](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/community-led-growth.html)
 - [Parcerias e canais de aquisição: crescer pegando carona em audiências que já confiam](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/parcerias-e-canais-de-aquisicao.html)
+- [Programa de indicação: transformar cliente satisfeito em canal de aquisição](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/programa-de-indicacao-referral.html)
+- [North Star Metric: a métrica norte que alinha produto, marketing e receita](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/north-star-metric-metrica-norte.html)
+- [Conteúdo e SEO com clusters de tópicos: autoridade que vira demanda](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/conteudo-seo-clusters-de-topicos.html)

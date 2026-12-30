@@ -1,5 +1,5 @@
 // Micheleto Growth PWA v11: páginas rede-primeiro, ativos cache-primeiro com atualização.
-const CACHE = "micheleto-growth-v14";
+const CACHE = "micheleto-growth-v15";
 const CORE = [
   "./", "index.html", "offline.html",
   "style/site.css?v=7", "script/site.js?v=7", "manifest.webmanifest",
@@ -7,7 +7,7 @@ const CORE = [
   "assets/experiments.svg", "assets/data-dashboard.svg", "assets/retention.svg", "assets/academy.svg",
   "roots/servicos/index.html", "roots/academy/index.html", "roots/micheleto/index.html",
   "roots/contato/index.html", "roots/noticias/index.html",
-  "roots/noticias/pilares-de-growth-marketing.html", "roots/noticias/google-analytics-ga4.html", "roots/noticias/onboarding-que-ativa.html", "roots/noticias/retencao-de-usuarios.html", "roots/noticias/gtm-produto-digital.html", "roots/noticias/seo-para-produtos-digitais.html", "roots/noticias/testes-ab-cro.html", "roots/noticias/metricas-de-growth.html", "roots/noticias/como-reduzir-cac.html", "roots/noticias/growth-para-aplicativos.html", "roots/noticias/o-que-e-growth-marketing.html", "roots/noticias/aso-otimizacao-lojas-de-aplicativos.html","roots/noticias/landing-page-que-converte.html","roots/noticias/trafego-pago-que-vende.html","roots/noticias/product-led-growth.html","roots/noticias/funil-de-growth-aarrr.html","roots/noticias/precificacao-e-monetizacao.html","roots/noticias/email-marketing-que-vende.html","roots/noticias/community-led-growth.html","roots/noticias/parcerias-e-canais-de-aquisicao.html","roots/palestras/index.html"
+  "roots/noticias/pilares-de-growth-marketing.html", "roots/noticias/google-analytics-ga4.html", "roots/noticias/onboarding-que-ativa.html", "roots/noticias/retencao-de-usuarios.html", "roots/noticias/gtm-produto-digital.html", "roots/noticias/seo-para-produtos-digitais.html", "roots/noticias/testes-ab-cro.html", "roots/noticias/metricas-de-growth.html", "roots/noticias/como-reduzir-cac.html", "roots/noticias/growth-para-aplicativos.html", "roots/noticias/o-que-e-growth-marketing.html", "roots/noticias/aso-otimizacao-lojas-de-aplicativos.html","roots/noticias/landing-page-que-converte.html","roots/noticias/trafego-pago-que-vende.html","roots/noticias/product-led-growth.html","roots/noticias/funil-de-growth-aarrr.html","roots/noticias/precificacao-e-monetizacao.html","roots/noticias/email-marketing-que-vende.html","roots/noticias/community-led-growth.html","roots/noticias/parcerias-e-canais-de-aquisicao.html","roots/noticias/programa-de-indicacao-referral.html","roots/noticias/north-star-metric-metrica-norte.html","roots/noticias/conteudo-seo-clusters-de-topicos.html","roots/palestras/index.html"
 ];
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
