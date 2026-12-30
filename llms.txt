@@ -18,3 +18,6 @@
 - [SEO para produtos digitais](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/seo-para-produtos-digitais.html)
 - [GTM de produto digital](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/gtm-produto-digital.html)
 - [Pilares de Growth Marketing](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/pilares-de-growth-marketing.html)
+- [Retenção de usuários: como fazer o cliente voltar sem comprar ele de novo](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/retencao-de-usuarios.html)
+- [Onboarding que ativa: do cadastro ao primeiro valor em poucos minutos](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/onboarding-que-ativa.html)
+- [Google Analytics GA4 e Search Console: medir para decidir, não para enfeitar relatório](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/google-analytics-ga4.html)

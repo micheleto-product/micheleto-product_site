@@ -1,0 +1,4 @@
+Contact: mailto:micheleto.ux@outlook.com
+Preferred-Languages: pt-BR, en
+Canonical: https://micheleto-product.github.io/micheleto-product_site/.well-known/security.txt
+Expires: 2027-12-30T23:59:00-03:00
