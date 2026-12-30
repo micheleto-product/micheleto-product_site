@@ -21,3 +21,6 @@
 - [Retenção de usuários: como fazer o cliente voltar sem comprar ele de novo](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/retencao-de-usuarios.html)
 - [Onboarding que ativa: do cadastro ao primeiro valor em poucos minutos](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/onboarding-que-ativa.html)
 - [Google Analytics GA4 e Search Console: medir para decidir, não para enfeitar relatório](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/google-analytics-ga4.html)
+- [ASO: como otimizar seu aplicativo na App Store e na Play Store](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/aso-otimizacao-lojas-de-aplicativos.html)
+- [Landing page que converte: oferta clara, prova e um próximo passo](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/landing-page-que-converte.html)
+- [Tráfego pago que vende: mídia com intenção, página pronta e leitura de funil](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/trafego-pago-que-vende.html)
