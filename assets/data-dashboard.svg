@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d"><title id="t">Dados e dashboards</title><desc id="d">Painel com funil, indicadores e gráfico.</desc><rect width="640" height="400" rx="28" fill="#EFF6FF"/><circle cx="560" cy="40" r="120" fill="#DBEAFE"/><circle cx="60" cy="380" r="110" fill="#E2E8F0"/>
+<rect x="80" y="60" width="480" height="280" rx="24" fill="#fff"/><rect x="115" y="92" width="170" height="18" rx="9" fill="#0D2EA0"/>
+<g><rect x="115" y="140" width="250" height="34" rx="10" fill="#0D2EA0"/><rect x="135" y="188" width="210" height="34" rx="10" fill="#2563EB"/><rect x="155" y="236" width="170" height="34" rx="10" fill="#38BDF8"/><rect x="175" y="284" width="130" height="34" rx="10" fill="#7DD3FC"/></g>
+<g fill="#E2E8F0"><rect x="405" y="140" width="115" height="78" rx="16"/><rect x="405" y="238" width="115" height="78" rx="16"/></g>
+<polyline points="420,196 448,172 472,182 505,152" fill="none" stroke="#0D2EA0" stroke-width="6" stroke-linecap="round"/>
+<circle cx="462" cy="277" r="28" fill="none" stroke="#0D2EA0" stroke-width="12" stroke-dasharray="120 60" transform="rotate(-90 462 277)"/></svg>

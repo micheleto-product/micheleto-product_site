@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d"><title id="t">Retenção e CRM</title><desc id="d">Ciclo de relacionamento com mensagens e retorno do cliente.</desc><rect width="640" height="400" rx="28" fill="#EFF6FF"/><circle cx="560" cy="40" r="120" fill="#DBEAFE"/><circle cx="60" cy="380" r="110" fill="#E2E8F0"/>
+<circle cx="320" cy="200" r="112" fill="none" stroke="#0D2EA0" stroke-width="18" stroke-dasharray="150 42" stroke-linecap="round"/>
+<path d="M438 150 l-8 48 -42 -28z" fill="#0D2EA0"/>
+<g font-family="Arial" font-size="18" font-weight="700" fill="#041553">
+<rect x="245" y="55" width="150" height="48" rx="24" fill="#fff"/><text x="320" y="86" text-anchor="middle">Valor</text>
+<rect x="445" y="178" width="150" height="48" rx="24" fill="#fff"/><text x="520" y="209" text-anchor="middle">Retorno</text>
+<rect x="245" y="300" width="150" height="48" rx="24" fill="#fff"/><text x="320" y="331" text-anchor="middle">Indicação</text>
+<rect x="45" y="178" width="150" height="48" rx="24" fill="#fff"/><text x="120" y="209" text-anchor="middle">Relação</text></g>
+<circle cx="320" cy="200" r="42" fill="#38BDF8"/><path d="M320 222 c-34-24-42-42-28-56 10-10 24-6 28 4 4-10 18-14 28-4 14 14 6 32-28 56z" fill="#041553"/></svg>

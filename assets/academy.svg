@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d"><title id="t">Micheleto Academy</title><desc id="d">Trilha de aprendizado com etapas e progresso.</desc><rect width="640" height="400" rx="28" fill="#EFF6FF"/><circle cx="560" cy="40" r="120" fill="#DBEAFE"/><circle cx="60" cy="380" r="110" fill="#E2E8F0"/>
+<path d="M90 320 C200 320 180 210 300 210 S430 110 550 90" fill="none" stroke="#0D2EA0" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 30"/>
+<g font-family="Arial" font-weight="800" font-size="24" text-anchor="middle">
+<circle cx="100" cy="318" r="42" fill="#0D2EA0"/><text x="100" y="327" fill="#fff">1</text>
+<circle cx="245" cy="238" r="42" fill="#2563EB"/><text x="245" y="247" fill="#fff">2</text>
+<circle cx="390" cy="162" r="42" fill="#38BDF8"/><text x="390" y="171" fill="#041553">3</text>
+<circle cx="540" cy="92" r="46" fill="#041553"/><text x="540" y="101" fill="#fff">✓</text></g>
+<g font-family="Arial" font-size="17" font-weight="700" fill="#041553"><text x="100" y="382" text-anchor="middle">Fundamento</text><text x="245" y="310" text-anchor="middle">Experimento</text><text x="390" y="234" text-anchor="middle">Dados</text><text x="540" y="164" text-anchor="middle">Aplicação</text></g></svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d"><title id="t">Growth para aplicativos</title><desc id="d">Celular com gráfico de instalações e ativação.</desc><rect width="640" height="400" rx="28" fill="#EFF6FF"/><circle cx="560" cy="40" r="120" fill="#DBEAFE"/><circle cx="60" cy="380" r="110" fill="#E2E8F0"/>
+<rect x="250" y="45" width="150" height="310" rx="30" fill="#041553"/><rect x="264" y="68" width="122" height="264" rx="20" fill="#fff"/>
+<rect x="284" y="92" width="82" height="16" rx="8" fill="#0D2EA0"/><rect x="284" y="122" width="58" height="10" rx="5" fill="#CBD5E1"/>
+<g fill="#38BDF8"><rect x="286" y="238" width="24" height="52" rx="6"/><rect x="322" y="210" width="24" height="80" rx="6"/><rect x="358" y="176" width="24" height="114" rx="6"/></g>
+<rect x="284" y="306" width="82" height="30" rx="15" fill="#0D2EA0"/>
+<g font-family="Arial" font-size="18" font-weight="700" fill="#041553"><rect x="70" y="110" width="140" height="46" rx="23" fill="#fff"/><text x="140" y="140" text-anchor="middle">ASO</text><rect x="430" y="150" width="150" height="46" rx="23" fill="#fff"/><text x="505" y="180" text-anchor="middle">Ativação</text><rect x="82" y="250" width="140" height="46" rx="23" fill="#fff"/><text x="152" y="280" text-anchor="middle">Onboarding</text></g></svg>
