@@ -12,17 +12,23 @@
 <meta name="apple-mobile-web-app-title" content="Micheleto Growth">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="../../manifest.webmanifest">
-<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../../img/section-hero/capa.png">
+<link rel="icon" href="../../assets/logo-mark.svg" type="image/svg+xml">
+<link rel="shortcut icon" href="../../assets/logo-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/logo-maskable.svg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Micheleto Growth">
 <meta property="og:title" content="Guilherme Micheleto | Minha história">
 <meta property="og:description" content="Da publicidade e do UX ao Growth: a trajetória de Guilherme Micheleto, dono e Founder da Micheleto Company, construindo produtos digitais em público.">
 <meta property="og:url" content="https://micheleto-product.github.io/micheleto-product_site/roots/micheleto/">
-<meta property="og:image" content="https://micheleto-product.github.io/micheleto-product_site/img/section-hero/capa.png">
+<meta property="og:image" content="https://micheleto-product.github.io/micheleto-product_site/assets/og-image.svg">
+<meta property="og:image:type" content="image/svg+xml">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Micheleto Growth, Growth para aplicativos e produtos digitais">
+<meta name="twitter:image" content="https://micheleto-product.github.io/micheleto-product_site/assets/og-image.svg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../../style/site.css?v=4">
+<link rel="stylesheet" href="../../style/site.css?v=5">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5NMLK1DDQ5"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5NMLK1DDQ5');</script>
@@ -34,10 +40,11 @@
 <header class="site-header">
   <div class="wrap header-in">
     <a class="brand" href="../../index.html" aria-label="Micheleto Growth, página inicial">
-      <img class="brand-mark" src="../../assets/icon.svg" alt="" width="42" height="42">
-      <span>Micheleto Growth<small>Guilherme Micheleto</small></span>
+      <img class="brand-mark" src="../../assets/logo-mark.svg" alt="" width="44" height="44">
+      <span class="brand-name">Micheleto <strong>Growth</strong><small>Guilherme Micheleto, Founder</small></span>
     </a>
-    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <button class="install-chip" type="button" data-install aria-label="Instalar o aplicativo Micheleto Growth"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.5v11M7.6 10.6 12 15l4.4-4.4"/><path d="M4.5 17.5v2A1.5 1.5 0 0 0 6 21h12a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span>Instalar</span></button>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu"><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span class="sr-only">Menu</span></button>
     <nav class="main-nav" id="main-nav" aria-label="Navegação principal"><ul><li><a href="../../roots/servicos/index.html">Serviços</a></li><li><a href="../../roots/academy/index.html">Academy</a></li><li><a href="../../roots/noticias/index.html">Notícias</a></li><li><a href="../../roots/micheleto/index.html" aria-current="page">Minha história</a></li><li><a href="../../roots/contato/index.html">Contato</a></li></ul></nav>
   </div>
 </header>
@@ -82,10 +89,22 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <h2>Micheleto Growth</h2>
+        <h2 class="sr-only">Micheleto Growth</h2>
+        <img class="footer-logo" src="../../assets/logo-horizontal.svg" alt="Micheleto Growth, Growth para apps e produtos digitais" width="320" height="75" loading="lazy">
         <p>Growth para aplicativos, produtos digitais e empresas que querem crescer com método, dados e aprendizado contínuo.</p>
         <p>Guilherme Micheleto, dono e Founder da Micheleto Company.</p>
-        <button class="btn btn--light install-button" type="button" hidden>Instalar o aplicativo</button>
+        <div class="install-box" id="instalar">
+          <button class="btn btn--light install-button" type="button" data-install><svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.5v11M7.6 10.6 12 15l4.4-4.4"/><path d="M4.5 17.5v2A1.5 1.5 0 0 0 6 21h12a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg> Instalar o aplicativo</button>
+          <p class="install-note" data-install-note>Baixe e instale para abrir como aplicativo, com ícone na tela inicial e acesso rápido, sem loja de aplicativos.</p>
+          <details class="install-help" data-install-help>
+            <summary>Como instalar no Android, no iPhone e no computador</summary>
+            <ol>
+              <li><strong>Android (Chrome):</strong> toque em <strong>Instalar o aplicativo</strong>. Se a instalação não abrir, toque no menu do navegador e escolha <strong>Instalar aplicativo</strong> ou <strong>Adicionar à tela inicial</strong>.</li>
+              <li><strong>iPhone (Safari):</strong> toque em <strong>Compartilhar</strong> e depois em <strong>Adicionar à Tela de Início</strong>.</li>
+              <li><strong>Computador (Chrome ou Edge):</strong> clique em <strong>Instalar o aplicativo</strong> ou no ícone de instalação na barra de endereço.</li>
+            </ol>
+          </details>
+        </div>
       </div>
       <nav aria-label="Serviços"><h3>Como eu ajudo</h3><ul>
         <li><a href="../../roots/servicos/index.html#estrategia">Estratégia de Growth</a></li>
@@ -113,7 +132,7 @@
     </div>
   </div>
 </footer>
-<nav class="app-bar" aria-label="Navegação do aplicativo"><a href="../../index.html"><span aria-hidden="true">⌂</span>Início</a><a href="../../roots/servicos/index.html"><span aria-hidden="true">↗</span>Serviços</a><a href="../../roots/academy/index.html"><span aria-hidden="true">◎</span>Academy</a><a href="../../roots/contato/index.html"><span aria-hidden="true">✉</span>Contato</a></nav>
-<script src="../../script/site.js?v=4" defer></script>
+<nav class="app-bar" aria-label="Navegação do aplicativo"><a class="app-bar__item" href="../../index.html"><span class="app-bar__icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.6 11.1 12 4.6l7.4 6.5"/><path d="M6.6 9.7V19a1.6 1.6 0 0 0 1.6 1.6h7.6A1.6 1.6 0 0 0 17.4 19V9.7"/><path d="M9.9 20.6v-4.9h4.2v4.9"/></svg></span><span class="app-bar__label">Início</span><span class="app-bar__signal" aria-hidden="true"></span></a><a class="app-bar__item" href="../../roots/servicos/index.html"><span class="app-bar__icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.2 20.4v-4.6M12 20.4v-8.2M18.8 20.4V8.6" stroke-width="2.7"/><path d="M4 11.4 9.8 7.6l3 2.1L19.6 3.4"/><path d="M14.9 3.3h4.8v4.8"/></svg></span><span class="app-bar__label">Serviços</span><span class="app-bar__signal" aria-hidden="true"></span></a><a class="app-bar__item" href="../../roots/academy/index.html"><span class="app-bar__icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.8 21.8 9.3 12 13.8 2.2 9.3Z"/><path d="M6.4 11.6v4.3c0 1.8 2.5 3.2 5.6 3.2s5.6-1.4 5.6-3.2v-4.3"/><path d="M21.8 9.3v5.4"/></svg></span><span class="app-bar__label">Academy</span><span class="app-bar__signal" aria-hidden="true"></span></a><a class="app-bar__item" href="../../roots/contato/index.html"><span class="app-bar__icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 5.2v9.6a2.7 2.7 0 0 1-2.7 2.7H12l-4.6 3.7v-3.7H6.2a2.7 2.7 0 0 1-2.7-2.7V5.2A2.7 2.7 0 0 1 6.2 2.5h11.6a2.7 2.7 0 0 1 2.7 2.7Z" transform="translate(0 1)"/><circle cx="8.2" cy="10.2" r=".4" fill="currentColor"/><circle cx="12" cy="10.2" r=".4" fill="currentColor"/><circle cx="15.8" cy="10.2" r=".4" fill="currentColor"/></svg></span><span class="app-bar__label">Contato</span><span class="app-bar__signal" aria-hidden="true"></span></a></nav>
+<script src="../../script/site.js?v=5" defer></script>
 </body>
 </html>
