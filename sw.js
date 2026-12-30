@@ -1,8 +1,8 @@
-// Micheleto Growth PWA v3: páginas rede-primeiro, ativos cache-primeiro com atualização.
-const CACHE = "micheleto-growth-v3";
+// Micheleto Growth PWA v4: páginas rede-primeiro, ativos cache-primeiro com atualização.
+const CACHE = "micheleto-growth-v4";
 const CORE = [
   "./", "index.html", "offline.html",
-  "style/site.css", "script/site.js", "manifest.webmanifest",
+  "style/site.css?v=4", "script/site.js?v=4", "manifest.webmanifest",
   "assets/icon.svg", "assets/hero-growth.svg", "assets/app-growth.svg",
   "assets/experiments.svg", "assets/data-dashboard.svg", "assets/retention.svg", "assets/academy.svg",
   "roots/servicos/index.html", "roots/academy/index.html", "roots/micheleto/index.html",
@@ -20,7 +20,7 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin) return;
-  if (req.mode === "navigate") {
+  if (req.mode === "navigate" || /\.(?:css|js|webmanifest)(?:\?|$)/.test(req.url)) {
     event.respondWith(fetch(req).then((res) => {
       const copy = res.clone();
       caches.open(CACHE).then((c) => c.put(req, copy));
