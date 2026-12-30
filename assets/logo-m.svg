@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Micheleto Growth">
+<title>Micheleto Growth</title>
+<defs>
+<linearGradient id="m" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0D2EA0"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+<linearGradient id="a" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#34E0A1"/></linearGradient>
+</defs>
+<path d="M108 404V152l148 146L404 152v252" fill="none" stroke="url(#m)" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M126 356 L204 292 L276 330 L424 158" fill="none" stroke="url(#a)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358 150h70v70" fill="none" stroke="#34E0A1" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="126" cy="356" r="20" fill="#FFFFFF" stroke="#0D2EA0" stroke-width="9"/>
+<circle cx="204" cy="292" r="20" fill="#FFFFFF" stroke="#0D2EA0" stroke-width="9"/>
+<circle cx="276" cy="330" r="20" fill="#FFFFFF" stroke="#0D2EA0" stroke-width="9"/>
+</svg>

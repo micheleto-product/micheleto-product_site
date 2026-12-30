@@ -1,21 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Micheleto Growth">
-<title>Micheleto Growth</title>
-<defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#041553"/><stop offset=".55" stop-color="#0D2EA0"/><stop offset="1" stop-color="#0369A1"/></linearGradient>
-<linearGradient id="curve" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#34E0A1"/></linearGradient>
-</defs>
-<rect width="512" height="512" fill="url(#g)"/>
-<clipPath id="clip"><rect width="512" height="512"/></clipPath>
-<g clip-path="url(#clip)"><circle cx="428" cy="84" r="120" fill="#38BDF8" opacity=".14"/><circle cx="70" cy="452" r="96" fill="#34E0A1" opacity=".10"/></g>
-<g transform="translate(256 256) scale(0.82) translate(-256 -256)">
-<rect x="146" y="88" width="196" height="336" rx="40" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-width="26"/>
-<rect x="216" y="118" width="56" height="13" rx="6.5" fill="#FFFFFF" opacity=".85"/>
-<rect x="188" y="330" width="26" height="52" rx="9" fill="#7DD3FC"/>
-<rect x="230" y="302" width="26" height="80" rx="9" fill="#38BDF8"/>
-<rect x="272" y="268" width="26" height="114" rx="9" fill="#34E0A1" opacity=".9"/>
-<path d="M176 344 L232 288 L272 306 L398 164" fill="none" stroke="url(#curve)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M330 158 L402 156 L400 228" fill="none" stroke="#34E0A1" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="176" cy="344" r="17" fill="#FFFFFF"/><circle cx="232" cy="288" r="17" fill="#FFFFFF"/><circle cx="272" cy="306" r="17" fill="#FFFFFF"/>
-<rect x="218" y="392" width="52" height="11" rx="5.5" fill="#FFFFFF" opacity=".7"/>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Micheleto Growth"><title>Micheleto Growth</title><defs>
+<linearGradient id="m" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0D2EA0"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+<linearGradient id="a" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#34E0A1"/></linearGradient>
+</defs><g transform="translate(256 256) scale(0.78) translate(-256 -256)">
+<path d="M108 404V152l148 146L404 152v252" fill="none" stroke="url(#m)" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M126 356 L204 292 L276 330 L424 158" fill="none" stroke="url(#a)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358 150h70v70" fill="none" stroke="#34E0A1" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="126" cy="356" r="20" fill="#FFFFFF" stroke="#0D2EA0" stroke-width="9"/>
+<circle cx="204" cy="292" r="20" fill="#FFFFFF" stroke="#0D2EA0" stroke-width="9"/>
+<circle cx="276" cy="330" r="20" fill="#FFFFFF" stroke="#0D2EA0" stroke-width="9"/>
+</g></svg>
