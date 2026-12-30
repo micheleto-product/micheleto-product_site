@@ -24,3 +24,6 @@
 - [ASO: como otimizar seu aplicativo na App Store e na Play Store](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/aso-otimizacao-lojas-de-aplicativos.html)
 - [Landing page que converte: oferta clara, prova e um próximo passo](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/landing-page-que-converte.html)
 - [Tráfego pago que vende: mídia com intenção, página pronta e leitura de funil](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/trafego-pago-que-vende.html)
+- [Product-Led Growth: quando o produto é o principal canal de crescimento](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/product-led-growth.html)
+- [Funil de Growth AARRR: aquisição, ativação, retenção, receita e indicação](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/funil-de-growth-aarrr.html)
+- [Precificação e monetização: cobrar pelo valor sem travar o crescimento](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/precificacao-e-monetizacao.html)
