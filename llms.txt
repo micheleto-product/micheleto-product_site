@@ -33,3 +33,6 @@
 - [Programa de indicação: transformar cliente satisfeito em canal de aquisição](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/programa-de-indicacao-referral.html)
 - [North Star Metric: a métrica norte que alinha produto, marketing e receita](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/north-star-metric-metrica-norte.html)
 - [Conteúdo e SEO com clusters de tópicos: autoridade que vira demanda](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/conteudo-seo-clusters-de-topicos.html)
+- [Plano de Growth de 90 dias: diagnóstico, testes e escala sem achismo](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/plano-de-growth-90-dias.html)
+- [Como contratar um consultor de Growth: o que avaliar antes de assinar](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/como-contratar-consultor-de-growth.html)
+- [Growth loops: ciclos de crescimento que se alimentam sozinhos](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/growth-loops-ciclos-de-crescimento.html)
