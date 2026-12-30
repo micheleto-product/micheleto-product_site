@@ -1,5 +1,5 @@
 // Micheleto Growth PWA v11: páginas rede-primeiro, ativos cache-primeiro com atualização.
-const CACHE = "micheleto-growth-v12";
+const CACHE = "micheleto-growth-v13";
 const CORE = [
   "./", "index.html", "offline.html",
   "style/site.css?v=7", "script/site.js?v=7", "manifest.webmanifest",
