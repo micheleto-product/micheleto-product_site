@@ -1,5 +1,5 @@
-// Micheleto Growth PWA v7: páginas rede-primeiro, ativos cache-primeiro com atualização.
-const CACHE = "micheleto-growth-v7";
+// Micheleto Growth PWA v8: páginas rede-primeiro, ativos cache-primeiro com atualização.
+const CACHE = "micheleto-growth-v8";
 const CORE = [
   "./", "index.html", "offline.html",
   "style/site.css?v=7", "script/site.js?v=7", "manifest.webmanifest",
@@ -7,7 +7,7 @@ const CORE = [
   "assets/experiments.svg", "assets/data-dashboard.svg", "assets/retention.svg", "assets/academy.svg",
   "roots/servicos/index.html", "roots/academy/index.html", "roots/micheleto/index.html",
   "roots/contato/index.html", "roots/noticias/index.html",
-  "roots/noticias/pilares-de-growth-marketing.html", "roots/palestras/index.html"
+  "roots/noticias/pilares-de-growth-marketing.html", "roots/noticias/gtm-produto-digital.html", "roots/noticias/seo-para-produtos-digitais.html", "roots/noticias/testes-ab-cro.html", "roots/noticias/metricas-de-growth.html", "roots/noticias/como-reduzir-cac.html", "roots/noticias/growth-para-aplicativos.html", "roots/noticias/o-que-e-growth-marketing.html", "roots/palestras/index.html"
 ];
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));

@@ -1,0 +1,20 @@
+# Micheleto Growth
+
+> Site pessoal de Guilherme Micheleto, dono e Founder, para vender serviços de Growth para empresas e produtos digitais, com ênfase em aplicativos. Micheleto Growth é diferente do Portfólio Micheleto (site de portfólio) e da Micheleto Company (holding de produtos digitais).
+
+## Páginas principais
+- [Início](https://micheleto-product.github.io/micheleto-product_site/)
+- [Serviços de Growth](https://micheleto-product.github.io/micheleto-product_site/roots/servicos/)
+- [Micheleto Academy](https://micheleto-product.github.io/micheleto-product_site/roots/academy/)
+- [Minha história](https://micheleto-product.github.io/micheleto-product_site/roots/micheleto/)
+- [Contato e proposta](https://micheleto-product.github.io/micheleto-product_site/roots/contato/)
+
+## Artigos de Growth
+- [O que é Growth Marketing](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/o-que-e-growth-marketing.html)
+- [Growth para aplicativos](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/growth-para-aplicativos.html)
+- [Como reduzir o CAC](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/como-reduzir-cac.html)
+- [Métricas de Growth](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/metricas-de-growth.html)
+- [Testes A/B e CRO](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/testes-ab-cro.html)
+- [SEO para produtos digitais](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/seo-para-produtos-digitais.html)
+- [GTM de produto digital](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/gtm-produto-digital.html)
+- [Pilares de Growth Marketing](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/pilares-de-growth-marketing.html)
