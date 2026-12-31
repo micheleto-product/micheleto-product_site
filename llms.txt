@@ -36,3 +36,6 @@
 - [Plano de Growth de 90 dias: diagnóstico, testes e escala sem achismo](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/plano-de-growth-90-dias.html)
 - [Como contratar um consultor de Growth: o que avaliar antes de assinar](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/como-contratar-consultor-de-growth.html)
 - [Growth loops: ciclos de crescimento que se alimentam sozinhos](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/growth-loops-ciclos-de-crescimento.html)
+- [Churn: como reduzir cancelamento sem prender o cliente](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/churn-como-reduzir-cancelamento.html)
+- [Copywriting que vende: mensagem clara antes de frase bonita](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/copywriting-que-vende.html)
+- [WhatsApp Business para vendas: atendimento rápido sem virar spam](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/whatsapp-business-para-vendas.html)
