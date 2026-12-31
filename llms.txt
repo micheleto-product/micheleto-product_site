@@ -51,3 +51,6 @@
 - [Automação de marketing: vender enquanto você atende, sem virar robô](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/automacao-de-marketing.html)
 - [Vídeo curto para empresas: Reels e TikTok que geram cliente, não só visualização](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/video-curto-reels-e-tiktok-para-empresas.html)
 - [LTV: quanto vale um cliente ao longo do tempo e por que isso muda seu Growth](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/ltv-valor-do-cliente-ao-longo-do-tempo.html)
+- [Upsell e cross-sell: vender mais para quem já é seu cliente](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/upsell-e-cross-sell.html)
+- [Marketing de influência para empresas: criador certo vale mais que audiência grande](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/marketing-de-influencia-para-empresas.html)
+- [NPS e pesquisa de satisfação: ouvir o cliente antes dele cancelar](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/nps-pesquisa-de-satisfacao.html)
