@@ -42,3 +42,6 @@
 - [Remarketing e retargeting sem perseguir o cliente](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/remarketing-retargeting-sem-perseguir.html)
 - [CRM para pequenas empresas: organizar cliente sem complicar](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/crm-para-pequenas-empresas.html)
 - [Pesquisa com cliente: entrevistas que viram decisão de Growth](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/pesquisa-com-cliente-entrevistas.html)
+- [Google Ads para pequenas empresas: começar sem queimar verba](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/google-ads-para-pequenas-empresas.html)
+- [Growth para e-commerce: vender mais sem depender só de desconto](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/growth-para-ecommerce.html)
+- [Ativação de usuários: a primeira semana decide se o cliente fica](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/ativacao-de-usuarios-primeira-semana.html)
