@@ -57,3 +57,6 @@
 - [Isca digital: capturar lead com algo útil antes de vender](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/isca-digital-captura-de-leads.html)
 - [Prova social e depoimentos: confiança que ajuda a vender](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/prova-social-e-depoimentos.html)
 - [Branding e posicionamento: ser lembrado pela coisa certa](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/branding-e-posicionamento-de-marca.html)
+- [Inteligência artificial no marketing: usar bem sem perder o controle](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/inteligencia-artificial-no-marketing.html)
+- [Sucesso do cliente: vender de novo para quem já comprou](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/sucesso-do-cliente-customer-success.html)
+- [Jornada do cliente: do primeiro clique à compra e além](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/jornada-do-cliente.html)
