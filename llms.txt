@@ -45,3 +45,6 @@
 - [Google Ads para pequenas empresas: começar sem queimar verba](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/google-ads-para-pequenas-empresas.html)
 - [Growth para e-commerce: vender mais sem depender só de desconto](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/growth-para-ecommerce.html)
 - [Ativação de usuários: a primeira semana decide se o cliente fica](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/ativacao-de-usuarios-primeira-semana.html)
+- [Meta Ads para pequenas empresas: anunciar no Instagram e Facebook sem desperdiçar](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/meta-ads-para-pequenas-empresas.html)
+- [SEO local: aparecer no Google quando o cliente procura perto dele](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/seo-local-perfil-da-empresa-no-google.html)
+- [Growth para SaaS B2B: crescer com pipeline, ativação e expansão](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/growth-para-saas-b2b.html)
