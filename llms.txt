@@ -39,3 +39,6 @@
 - [Churn: como reduzir cancelamento sem prender o cliente](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/churn-como-reduzir-cancelamento.html)
 - [Copywriting que vende: mensagem clara antes de frase bonita](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/copywriting-que-vende.html)
 - [WhatsApp Business para vendas: atendimento rápido sem virar spam](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/whatsapp-business-para-vendas.html)
+- [Remarketing e retargeting sem perseguir o cliente](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/remarketing-retargeting-sem-perseguir.html)
+- [CRM para pequenas empresas: organizar cliente sem complicar](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/crm-para-pequenas-empresas.html)
+- [Pesquisa com cliente: entrevistas que viram decisão de Growth](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/pesquisa-com-cliente-entrevistas.html)
