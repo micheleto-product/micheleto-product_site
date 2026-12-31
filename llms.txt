@@ -48,3 +48,6 @@
 - [Meta Ads para pequenas empresas: anunciar no Instagram e Facebook sem desperdiçar](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/meta-ads-para-pequenas-empresas.html)
 - [SEO local: aparecer no Google quando o cliente procura perto dele](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/seo-local-perfil-da-empresa-no-google.html)
 - [Growth para SaaS B2B: crescer com pipeline, ativação e expansão](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/growth-para-saas-b2b.html)
+- [Automação de marketing: vender enquanto você atende, sem virar robô](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/automacao-de-marketing.html)
+- [Vídeo curto para empresas: Reels e TikTok que geram cliente, não só visualização](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/video-curto-reels-e-tiktok-para-empresas.html)
+- [LTV: quanto vale um cliente ao longo do tempo e por que isso muda seu Growth](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/ltv-valor-do-cliente-ao-longo-do-tempo.html)
