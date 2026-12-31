@@ -54,3 +54,6 @@
 - [Upsell e cross-sell: vender mais para quem já é seu cliente](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/upsell-e-cross-sell.html)
 - [Marketing de influência para empresas: criador certo vale mais que audiência grande](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/marketing-de-influencia-para-empresas.html)
 - [NPS e pesquisa de satisfação: ouvir o cliente antes dele cancelar](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/nps-pesquisa-de-satisfacao.html)
+- [Isca digital: capturar lead com algo útil antes de vender](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/isca-digital-captura-de-leads.html)
+- [Prova social e depoimentos: confiança que ajuda a vender](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/prova-social-e-depoimentos.html)
+- [Branding e posicionamento: ser lembrado pela coisa certa](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/branding-e-posicionamento-de-marca.html)
