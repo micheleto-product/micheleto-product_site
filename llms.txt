@@ -60,3 +60,4 @@
 - [Inteligência artificial no marketing: usar bem sem perder o controle](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/inteligencia-artificial-no-marketing.html)
 - [Sucesso do cliente: vender de novo para quem já comprou](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/sucesso-do-cliente-customer-success.html)
 - [Jornada do cliente: do primeiro clique à compra e além](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/jornada-do-cliente.html)
+- [Diagnóstico de Growth: achar o gargalo antes de gastar](https://micheleto-product.github.io/micheleto-product_site/roots/noticias/diagnostico-de-growth.html)
