@@ -143,6 +143,60 @@
     markInstalled();
   });
 
+
+  // Diagnóstico rápido: tudo local, nada é enviado sem o clique do visitante.
+  var diagForm = document.querySelector("[data-diagnostico]");
+  if (diagForm) {
+    var RECS = {
+      aquisicao: { titulo: "Seu gargalo provável: aquisição", texto: "Pouca gente certa chegando limita tudo o resto. O primeiro passo é escolher um ou dois canais com custo sob controle (SEO, tráfego pago, ASO, parcerias) e medir o que acontece depois do clique, não só o clique.", ancora: "aquisicao", rotulo: "Aquisição" },
+      ativacao: { titulo: "Seu gargalo provável: ativação", texto: "A pessoa chega, mas não alcança o primeiro valor rápido o bastante. Onboarding curto, primeira experiência guiada e uma ação inicial clara costumam destravar mais que campanha nova.", ancora: "conversao", rotulo: "Ativação" },
+      conversao: { titulo: "Seu gargalo provável: conversão", texto: "Interesse existe, decisão não. Página clara, oferta com contexto, prova perto do botão e teste A/B com hipótese atacam exatamente esse vazamento.", ancora: "conversao", rotulo: "Conversão" },
+      retencao: { titulo: "Seu gargalo provável: retenção", texto: "Você paga para trazer quem depois some. Acompanhamento pós-venda, CRM e automação com consentimento fazem o cliente voltar e indicar, baixando o custo de crescer.", ancora: "retencao", rotulo: "Retenção" },
+      dados: { titulo: "Seu gargalo provável: dados para decidir", texto: "Sem saber qual canal traz cliente, qualquer investimento vira aposta. GA4 bem configurado, eventos certos e um painel simples mostram onde o dinheiro trabalha.", ancora: "dados-produto", rotulo: "Dados e analytics" }
+    };
+    var progress = diagForm.querySelector("[data-diag-progress]");
+    var result = diagForm.querySelector("[data-diag-result]");
+    var resetBtn = diagForm.querySelector("[data-diag-reset]");
+    function answered() {
+      var n = 0;
+      for (var i = 1; i <= 5; i++) if (diagForm.querySelector('input[name="diag-q' + i + '"]:checked')) n++;
+      return n;
+    }
+    diagForm.addEventListener("change", function () {
+      progress.textContent = answered() + " de 5 respondidas";
+    });
+    diagForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (answered() < 5) {
+        progress.textContent = "Responda as 5 perguntas para ver o resultado (" + answered() + " de 5).";
+        var missing = diagForm.querySelector("fieldset:not(:has(input:checked)) input");
+        if (missing) missing.focus();
+        return;
+      }
+      var scores = {};
+      diagForm.querySelectorAll("input:checked").forEach(function (input) {
+        scores[input.value] = (scores[input.value] || 0) + 1;
+      });
+      var best = Object.keys(scores).sort(function (a, b) { return scores[b] - scores[a]; })[0];
+      var rec = RECS[best];
+      var msg = encodeURIComponent("Olá, Guilherme. Fiz o diagnóstico rápido no Micheleto Growth e meu gargalo provável é " + rec.rotulo.toLowerCase() + ". Quero conversar sobre Growth para meu aplicativo ou empresa.");
+      result.innerHTML = "<h3>" + rec.titulo + "</h3><p>" + rec.texto + "</p>" +
+        '<div class="actions"><a class="btn btn--light" href="https://api.whatsapp.com/send?phone=5511910725225&amp;text=' + msg + '" data-track="click_diag_whatsapp">Conversar sobre esse gargalo</a>' +
+        '<a class="btn btn--outline-light" href="roots/servicos/index.html#' + rec.ancora + '">Ver o serviço dessa etapa</a></div>';
+      result.hidden = false;
+      resetBtn.hidden = false;
+      track("diagnostico_resultado", { gargalo: best });
+      result.focus({ preventScroll: false });
+    });
+    resetBtn.addEventListener("click", function () {
+      diagForm.reset();
+      result.hidden = true; result.innerHTML = "";
+      resetBtn.hidden = true;
+      progress.textContent = "0 de 5 respondidas";
+      track("diagnostico_refazer", {});
+    });
+  }
+
   var year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());
 })();

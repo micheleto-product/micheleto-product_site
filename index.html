@@ -28,7 +28,7 @@
 <meta property="og:image:alt" content="Micheleto Growth, Growth para aplicativos e produtos digitais">
 <meta name="twitter:image" content="https://micheleto-product.github.io/micheleto-product_site/assets/og-image.svg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="./style/site.css?v=7">
+<link rel="stylesheet" href="./style/site.css?v=8">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5NMLK1DDQ5"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5NMLK1DDQ5');</script>
@@ -81,6 +81,25 @@
     <article class="card"><div class="icon-badge" aria-hidden="true">◎</div><h3>Você converte, mas não retém</h3><p>O cliente entra, usa pouco e some. Sem ativação, relacionamento e valor recorrente, crescer fica cada vez mais caro.</p></article>
     <article class="card"><div class="icon-badge" aria-hidden="true">▦</div><h3>Você decide sem dado confiável</h3><p>Relatórios soltos, métricas que não conversam e teste sem hipótese. A decisão vira achismo e o aprendizado se perde.</p></article>
   </div>
+</div></section>
+
+
+<section class="section section--white" id="diagnostico"><div class="wrap">
+  <div class="section-head">
+    <p class="eyebrow">Diagnóstico rápido · 1 minuto</p>
+    <h2>Onde o seu crescimento está travando?</h2>
+    <p>Responda 5 perguntas e veja qual etapa atacar primeiro. Nada é enviado: o resultado fica só no seu aparelho, e você decide se quer conversar comigo sobre ele.</p>
+  </div>
+  <form class="diag" data-diagnostico novalidate>
+    <fieldset class="diag-q"><legend><span class="diag-num">1</span> Hoje, qual é a maior dificuldade para crescer?</legend><label class="diag-opt"><input type="radio" name="diag-q1" value="aquisicao"><span>Pouca gente nova chega: falta tráfego, instalação ou pedido de orçamento.</span></label><label class="diag-opt"><input type="radio" name="diag-q1" value="conversao"><span>Gente chega, mas não compra, não cadastra ou não pede orçamento.</span></label><label class="diag-opt"><input type="radio" name="diag-q1" value="retencao"><span>O cliente entra, usa pouco e não volta.</span></label></fieldset><fieldset class="diag-q"><legend><span class="diag-num">2</span> Quando alguém conhece sua empresa ou aplicativo, o que acontece?</legend><label class="diag-opt"><input type="radio" name="diag-q2" value="ativacao"><span>A pessoa não entende rápido o valor e abandona no começo.</span></label><label class="diag-opt"><input type="radio" name="diag-q2" value="conversao"><span>Ela entende, compara, mas trava antes de decidir.</span></label><label class="diag-opt"><input type="radio" name="diag-q2" value="aquisicao"><span>Quase ninguém conhece ainda: o alcance é o problema.</span></label></fieldset><fieldset class="diag-q"><legend><span class="diag-num">3</span> Como você decide onde investir em marketing?</legend><label class="diag-opt"><input type="radio" name="diag-q3" value="dados"><span>No achismo: não sei qual canal traz cliente de verdade.</span></label><label class="diag-opt"><input type="radio" name="diag-q3" value="dados"><span>Tenho números soltos que não conversam entre si.</span></label><label class="diag-opt"><input type="radio" name="diag-q3" value="aquisicao"><span>Sei o que funciona, falta verba e canal para escalar.</span></label></fieldset><fieldset class="diag-q"><legend><span class="diag-num">4</span> O que acontece depois da primeira compra ou cadastro?</legend><label class="diag-opt"><input type="radio" name="diag-q4" value="retencao"><span>Não há acompanhamento: o cliente some em silêncio.</span></label><label class="diag-opt"><input type="radio" name="diag-q4" value="retencao"><span>Há contato, mas sem rotina nem automação.</span></label><label class="diag-opt"><input type="radio" name="diag-q4" value="conversao"><span>O pós-venda funciona; o gargalo é fechar a primeira venda.</span></label></fieldset><fieldset class="diag-q"><legend><span class="diag-num">5</span> Se você pudesse corrigir uma coisa nos próximos 90 dias, seria:</legend><label class="diag-opt"><input type="radio" name="diag-q5" value="aquisicao"><span>Trazer mais gente certa, com custo sob controle.</span></label><label class="diag-opt"><input type="radio" name="diag-q5" value="conversao"><span>Converter mais quem já chega.</span></label><label class="diag-opt"><input type="radio" name="diag-q5" value="retencao"><span>Fazer quem já é cliente voltar, comprar de novo e indicar.</span></label></fieldset>
+    <div class="diag-foot">
+      <p class="diag-progress" data-diag-progress aria-live="polite">0 de 5 respondidas</p>
+      <button class="btn btn--primary" type="submit">Ver meu gargalo</button>
+      <button class="btn btn--outline" type="button" data-diag-reset hidden>Refazer</button>
+    </div>
+    <div class="diag-result" data-diag-result hidden tabindex="-1" aria-live="polite"></div>
+  </form>
+  <p class="microcopy">Quer entender o método antes? Leia o artigo <a href="roots/noticias/diagnostico-de-growth.html">Diagnóstico de Growth: achar o gargalo antes de gastar</a>.</p>
 </div></section>
 
 <section class="section section--white"><div class="wrap">
@@ -271,6 +290,6 @@
   </div>
 </footer>
 <nav class="app-bar" aria-label="Navegação do aplicativo"><a class="app-bar__item" href="./index.html" aria-current="page"><span class="app-bar__icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.6 11.1 12 4.6l7.4 6.5"/><path d="M6.6 9.7V19a1.6 1.6 0 0 0 1.6 1.6h7.6A1.6 1.6 0 0 0 17.4 19V9.7"/><path d="M9.9 20.6v-4.9h4.2v4.9"/></svg></span><span class="app-bar__label">Início</span><span class="app-bar__signal" aria-hidden="true"></span></a><a class="app-bar__item" href="./roots/servicos/index.html"><span class="app-bar__icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.2 20.4v-4.6M12 20.4v-8.2M18.8 20.4V8.6" stroke-width="2.7"/><path d="M4 11.4 9.8 7.6l3 2.1L19.6 3.4"/><path d="M14.9 3.3h4.8v4.8"/></svg></span><span class="app-bar__label">Serviços</span><span class="app-bar__signal" aria-hidden="true"></span></a><a class="app-bar__item" href="./roots/academy/index.html"><span class="app-bar__icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4.8 21.8 9.3 12 13.8 2.2 9.3Z"/><path d="M6.4 11.6v4.3c0 1.8 2.5 3.2 5.6 3.2s5.6-1.4 5.6-3.2v-4.3"/><path d="M21.8 9.3v5.4"/></svg></span><span class="app-bar__label">Academy</span><span class="app-bar__signal" aria-hidden="true"></span></a><a class="app-bar__item" href="./roots/contato/index.html"><span class="app-bar__icon"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 5.2v9.6a2.7 2.7 0 0 1-2.7 2.7H12l-4.6 3.7v-3.7H6.2a2.7 2.7 0 0 1-2.7-2.7V5.2A2.7 2.7 0 0 1 6.2 2.5h11.6a2.7 2.7 0 0 1 2.7 2.7Z" transform="translate(0 1)"/><circle cx="8.2" cy="10.2" r=".4" fill="currentColor"/><circle cx="12" cy="10.2" r=".4" fill="currentColor"/><circle cx="15.8" cy="10.2" r=".4" fill="currentColor"/></svg></span><span class="app-bar__label">Contato</span><span class="app-bar__signal" aria-hidden="true"></span></a></nav>
-<script src="./script/site.js?v=7" defer></script>
+<script src="./script/site.js?v=8" defer></script>
 </body>
 </html>
